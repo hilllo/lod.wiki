@@ -20,3 +20,9 @@
     2.4. [Troop Illustration](https://github.com/hilllo/lod/wiki/2.-Game-Components#24-troop-illustration)
 
     2.5. [Dominion Piece Illustration](https://github.com/hilllo/lod/wiki/2.-Game-Components#25-dominion-piece-illustration)
+
+3. [Setting Up The Game](https://github.com/hilllo/lod/wiki/3.-Setting-up-the-game)
+
+    3.1. [Laying Out The Game Components](https://github.com/hilllo/lod/wiki/3.-Setting-up-the-game#31-laying-out-the-game-components)
+
+    3.2. [Play Order](https://github.com/hilllo/lod/wiki/3.-Setting-up-the-game#32play-order)
