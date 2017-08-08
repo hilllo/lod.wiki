@@ -26,3 +26,5 @@
     3.1. [Laying Out The Game Components](https://github.com/hilllo/lod/wiki/3.-Setting-up-the-game#31-laying-out-the-game-components)
 
     3.2. [Play Order](https://github.com/hilllo/lod/wiki/3.-Setting-up-the-game#32play-order)
+
+4. [Turn Order](https://github.com/hilllo/lod/wiki/4.-Turn-Order)
