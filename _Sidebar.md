@@ -40,4 +40,7 @@
     6.1. [Explanation](https://github.com/hilllo/lod/wiki/6.-Take-Actions#61explanation)
 
     6.2. [Details](https://github.com/hilllo/lod/wiki/6.-Take-Actions#62details)
+
 7. [Check Victory](https://github.com/hilllo/lod/wiki/7.-Check-Victory)
+
+8. [End of Turn](https://github.com/hilllo/lod/wiki/8.-End-of-Turn)
