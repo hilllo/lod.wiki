@@ -46,3 +46,5 @@
 8. [End of Turn](https://github.com/hilllo/lod/wiki/8.-End-of-Turn)
 
 9. [Strategy Tips](https://github.com/hilllo/lod/wiki/9.-Strategy-tips)
+
+10. [Character Table](https://github.com/hilllo/lod/wiki/10.-Character-Table)
