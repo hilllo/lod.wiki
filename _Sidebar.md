@@ -44,3 +44,4 @@
 7. [Check Victory](https://github.com/hilllo/lod/wiki/7.-Check-Victory)
 
 8. [End of Turn](https://github.com/hilllo/lod/wiki/8.-End-of-Turn)
+9. [Strategy Tips](https://github.com/hilllo/lod/wiki/9.-Strategy-tips)
