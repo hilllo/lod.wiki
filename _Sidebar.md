@@ -1,6 +1,9 @@
 [Home](https://github.com/hilllo/lod/wiki)
 
 [Postmortem: A practise of boardgame design](http://hilllo.com/lord-of-dominion-postmortem/)
+
+***
+
 1. [Introduction](https://github.com/hilllo/lod/wiki/1.-Introduction)
 
     1.1. [Brief back story](https://github.com/hilllo/lod/wiki/1.-Introduction#11-brief-back-story)
